@@ -1,4 +1,4 @@
-🔭 # 💫 About Me:
+💫 About Me:
 💻 B.Tech Computer Science & Engineering Student at GCET
 🎓 Pursuing B.Tech at Galgotias College of Engineering and Technology (GCET)
 🏛️ Affiliated with Dr. A.P.J. Abdul Kalam Technical University (AKTU)
